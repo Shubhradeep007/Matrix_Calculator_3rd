@@ -35,8 +35,6 @@ const initialState = {
   matrixA: null,
   matrixB: null,
   matrixSum: null,
-  matrixSub: null,
-  matrixMul: null,
 };
 
 const matrixReducer = (state, action) => {
